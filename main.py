@@ -1,6 +1,9 @@
 import time
 import sys
 
+# TODO: Add optional input validation (e.g., reject non-integer values) when this function is used with user-provided data.
+# TODO: Add a simple CLI entry point so users can run sorting + visualization directly from terminal.
+# TODO: Add a configurable speed parameter (CLI or function arg) to control visualization delay globally.
 
 # ANSI color codes
 class Colors:
@@ -31,6 +34,9 @@ def display_array(arr, comparing_indices=None, sorted_indices=None, pass_num=0, 
         pass_num: Current pass number
         total_passes: Total expected passes
         delay: Delay in seconds between redraws
+
+    TODO:
+        - Add a non-ANSI fallback mode for terminals that do not support color escapes.
     """
     if not sorted_indices:
         sorted_indices = set()
@@ -69,6 +75,9 @@ def bubble_sort(arr, visualize=False):
         
     Returns:
         Sorted list
+
+    TODO:
+        - Add optional metrics output (comparisons, swaps, elapsed time) for report analysis.
     """
     n = len(arr)
     sorted_indices = set()
