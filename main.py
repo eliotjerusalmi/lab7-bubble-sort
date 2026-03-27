@@ -90,6 +90,7 @@ def bubble_sort(arr, visualize=False):
             
             if arr[j] > arr[j + 1]:
                 arr[j], arr[j + 1] = arr[j + 1], arr[j]
+                swapped = True
 
         if not swapped:
             break
@@ -99,3 +100,5 @@ def bubble_sort(arr, visualize=False):
         sorted_indices = set(range(n))
         display_array(arr, sorted_indices=sorted_indices, pass_num=pass_num, total_passes=pass_num, delay=0.05)
         print()  # Newline after visualization
+
+    return arr
