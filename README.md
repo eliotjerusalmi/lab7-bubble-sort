@@ -3,21 +3,27 @@
 ## Description
 This project implements the bubble sort algorithm and visualizes it in real time using pygame.
 
-The visualization highlights:
-- Elements being compared
-- Sorted elements
-- Current pass of the algorithm
-
-## How it works
-The bubble sort algorithm repeatedly compares adjacent elements and swaps them if they are in the wrong order. After each pass, the largest unsorted element is placed at the end of the list.
+The application displays an array as vertical bars and highlights:
+- the elements currently being compared
+- the elements already sorted
+- the current pass of the algorithm
 
 ## Requirements
-- Python 3
-- pygame
+- Python 3.10+ recommended
+- pygame==2.6.1
 
 ## Installation
-1. Create a virtual environment:python -m venv .venv
-2. Activate it:.venv\Scripts\activate
-3. Install pygame:pip install pygame
 
-## Run the program
+1. Create a virtual environment:
+```bash
+python -m venv .venv
+# Bubble Sort Visualization (Pygame)
+
+Activate it on Windows:
+.venv\Scripts\activate.bat
+Install dependencies:
+pip install -r requirements.txt
+Run the program
+python main.py
+
+A pygame window should open and display the bubble sort visualization.

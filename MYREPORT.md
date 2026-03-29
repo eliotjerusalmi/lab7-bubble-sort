@@ -1,31 +1,29 @@
-# Project Report
+# My Report
 
-## Overview
-This project implements a bubble sort algorithm and visualizes it using pygame.
+## Project Overview
+This project implements the bubble sort algorithm and visualizes it using pygame.
 
-## Algorithm Explanation
-Bubble sort works by repeatedly comparing adjacent elements and swapping them if they are in the wrong order. After each pass, the largest element moves to its correct position.
+## Objective
+The goal of the project was to better understand how bubble sort works by showing each comparison and swap visually.
 
-## Visualization
-The program displays the array as bars and highlights:
-- Elements being compared
-- Sorted elements
-- Current pass number
+## How It Works
+The program generates a random array of integers and displays it as vertical bars in a pygame window. During the sorting process:
+- the bars being compared are highlighted in yellow
+- the bars that have reached their final position are highlighted in green
+- the current pass number is displayed on the screen
 
-## What I learned
-- How sorting algorithms work
-- How to use pygame for visualization
-- How to structure a program with a loop
+## What I Learned
+Through this project, I learned:
+- how the bubble sort algorithm works step by step
+- how to use pygame to create a graphical window
+- how rendering works in a loop
+- how to connect algorithm logic to a real-time visualization
 
 ## Challenges
-- Synchronizing sorting with visualization
-- Managing delays for smooth animation
-- Tracking sorted elements
-
-## Solutions
-- Used a delay parameter to control speed
-- Used a set to track sorted indices
-- Updated the display after each comparison
+The main challenges were:
+- making sure the visualization stayed synchronized with the sorting logic
+- updating the display at the right time
+- making the program easy to run with a proper entry point
 
 ## Conclusion
-This project helped me understand both algorithm logic and basic graphical programming using pygame.
+This project helped me understand both a classical sorting algorithm and the basics of graphical programming with pygame.
